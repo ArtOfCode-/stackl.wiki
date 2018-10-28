@@ -21,8 +21,9 @@ If `cookie_file` is specified, cookies will take precedence over using credentia
 If successful, this method will return the `requests.Session` that the client is using, to allow you to extract and save cookies. **Cookie saving will not be done automatically.**
 
 ```python
-# Log in to only the default server (specified in the call to ChatClient; defaults to
-# stackexchange.com if not), and only use credentials - don't try to log in with cached cookies.
+# Log in to only the default server (specified in the call to ChatClient; defaults
+# to stackexchange.com if not), and only use credentials - don't try to log in
+# with cached cookies.
 client.login('me@example.com', 'secure-password123')
 ```
 
