@@ -1,4 +1,4 @@
- - [`stackl.ChatClient`]
+ - [`stackl.ChatClient`](https://github.com/ArtOfCode-/stackl/wiki/stackl.ChatClient)
  - [`stackl.models.Room`]
  - [`stackl.models.User`]
  - [`stackl.models.Message`]
