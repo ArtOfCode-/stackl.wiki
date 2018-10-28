@@ -21,14 +21,15 @@ If `cookie_file` is specified, cookies will take precedence over using credentia
 If successful, this method will return the `requests.Session` that the client is using, to allow you to extract and save cookies. **Cookie saving will not be done automatically.**
 
 ```python
-# Log in to only the default server (specified in the call to ChatClient; defaults to stackexchange.com if not), and
-# only use credentials - don't try to log in with cached cookies.
+# Log in to only the default server (specified in the call to ChatClient; defaults to
+# stackexchange.com if not), and only use credentials - don't try to log in with cached cookies.
 client.login('me@example.com', 'secure-password123')
 ```
 
 ```python
 # Log in to two of the three servers, and use cookies if they're available.
-session = client.login('me@example.com', secure-password123', servers=['stackexchange.com', 'stackoverflow.com'],
+session = client.login('me@example.com', secure-password123',
+                       servers=['stackexchange.com', 'stackoverflow.com'],
                        cookie_file='cookies.p')
 with open('cookies.p', 'wb') as f:
     pickle.dump(session.cookies, f)
@@ -37,7 +38,8 @@ with open('cookies.p', 'wb') as f:
 ```python
 # Log in as before, and catch errors if login fails.
 try:
-    client.login('me@example.com', secure-password123', servers=['stackexchange.com', 'stackoverflow.com'],
+    client.login('me@example.com', secure-password123',
+                 servers=['stackexchange.com', 'stackoverflow.com'],
                  cookie_file='cookies.p')
 except stackl.errors.LoginError:
     print("Oh no!")
